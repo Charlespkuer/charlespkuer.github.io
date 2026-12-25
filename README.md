@@ -1,14 +1,15 @@
 # Eigenroam Lab
-This repository hosts the static Eigenroam Lab website on GitHub Pages. No build step, external service, or tracking scripts are required.
+A multi-page, bilingual, static personal website. GitHub Pages publishes `main` without a build step.
 
-## Local preview
-Open `index.html` in a browser, or run `python -m http.server 8000` from the repository root and visit `http://localhost:8000`.
+## Pages
+- `index.html` — lab overview.
+- `research.html` — quantum learning interests and scientific software contributions.
+- `projects.html` — free/open-source and planned paid-download categories.
+- `open-source.html` — public project descriptions and repository links.
+- `paid-downloads.html` — showcase placeholder for future software. No sales, payment collection, personal-data collection, or download keys.
+- `about.html` — Charles, education, the lab identity and public contact details.
 
-## Maintenance
-- `index.html`: content, project links, and Chinese translations (`data-zh`).
-- `styles.css`: layout and brand colors.
-- `site.js`: language toggle with local preference.
-- `assets/`: A5 modular E symbol and local font. Manrope is distributed under its accompanying OFL license.
-- `.nojekyll`: publish static files directly on GitHub Pages.
+## Preview and maintenance
+Open `index.html` in a browser or run `python -m http.server 8000` from the root. The six pages use ordinary relative links, shared `styles.css`, the A5 symbol and local Manrope font in `assets/`, and `site.js` for English/Chinese preferences. Edit text in the HTML and translations in `data-zh`. Review a pull request before merging to `main`.
 
-Use a dedicated branch for changes and review a pull request before merging to `main`. Pages serves the configured deployment branch. Keep unpublished research, credentials, private notes, and personal data out of this public repository.
+GitHub Pages is a public project showcase; actual paid transactions and authorized delivery need a separate appropriate commerce service. Do not store paid binaries, secrets, private research or buyer data in this public repository.
