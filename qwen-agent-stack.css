@@ -1,0 +1,13 @@
+/* Product 002 · Qwen Agent Stack architecture pack (extends money-shift.css) */
+.qas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.qas-card{border:1px solid var(--line);border-radius:12px;padding:26px;background:#fff}
+.qas-card h3{font-size:22px;margin:10px 0 12px}
+.qas-card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 12px}
+.qas-card ul{padding-left:20px;margin:0;line-height:1.75;color:#3d4a3a;font-size:14px}
+.qas-kicker{font-family:var(--mono);font-size:11px;color:var(--moss);font-weight:700;letter-spacing:.06em}
+.qas-contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;padding-left:20px;margin:0;line-height:1.65}
+.qas-contents li{margin-bottom:4px}
+.qas-meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.qas-meta span{font-family:var(--mono);font-size:11px;border:1px solid #c7d1bd;border-radius:3px;padding:3px 8px;color:#4d6730}
+@media(max-width:900px){.qas-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.qas-contents{grid-template-columns:1fr}.qas-card{padding:20px}}
